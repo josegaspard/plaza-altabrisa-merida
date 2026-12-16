@@ -20,9 +20,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Jost:wght@200;300;400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/site.css?v=20261125b">
+<link rel="stylesheet" href="css/site.css?v=20261216">
 <link rel="preload" as="image" href="images/home/slot-1.jpg" media="(min-width: 768px)">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ShoppingCenter", "name": "Plaza Altabrisa Mérida", "url": "https://plazaaltabrisa.com/", "description": "Somos un centro comercial diseñado para que las compras, la diversión, el entretenimiento, el ejercicio y el trabajo resulten experiencia memorable.", "image": "https://plazaaltabrisa.com/images/home/slot-1.jpg", "logo": "https://plazaaltabrisa.com/images/logo.png", "telephone": "+529991679719", "email": "y.yam@incarso.com", "address": {"@type": "PostalAddress", "streetAddress": "Calle 7 452 Por 20 y 22, Frac. Altabrisa", "addressLocality": "Mérida", "addressRegion": "Yucatán", "postalCode": "97130", "addressCountry": "MX"}, "sameAs": ["https://www.facebook.com/altabrisameridamx", "https://www.instagram.com/plazaaltabrisa", "https://twitter.com/plazaaltabrisa"]}</script>
+<link rel="stylesheet" href="css/homologa.css?v=20261216">
 </head>
 <body>
 
@@ -41,146 +42,26 @@
 </header>
 
 <main>
-  <section class="hero" aria-label="Portada">
-    <div class="hero__aside">
-      <div>
-        <h1 class="hero__title">Plaza Altabrisa Mérida</h1>
-      </div>
-    </div>
-    <div class="hero__frame framed">
-      <picture class="hero__media">
-        <source media="(max-width: 767px)" srcset="images/home/slot-1-mob.jpg">
-        <img src="images/home/slot-1.jpg" alt="Atrio central y dos niveles de tiendas de Plaza Altabrisa Mérida" width="1600" height="900" fetchpriority="high" style="object-position:center 50%">
-      </picture>
+  <section class="h-hero" aria-label="Portada">
+    <picture><source media="(max-width: 767px)" srcset="images/home/slot-1-mob.webp" type="image/webp"><source media="(max-width: 767px)" srcset="images/home/slot-1-mob.jpg"><source srcset="images/home/slot-1.webp" type="image/webp"><img src="images/home/slot-1.jpg" alt="Atrio central y dos niveles de tiendas de Plaza Altabrisa Mérida" width="2048" height="915" fetchpriority="high"></picture>
+    <div class="h-hero__txt"><h1 class="h-hero__title" data-cc="nombre">Plaza Altabrisa Mérida</h1></div>
+  </section>
+
+  <section class="h-split">
+    <div class="h-split__img"><img src="images/home/slot-2.jpg" alt="Interior de Plaza Altabrisa Mérida" width="1270" height="956" loading="lazy"></div>
+    <div class="h-split__txt reveal">
+      <h2 class="h-split__title">Compras, diversión y entretenimiento</h2>
+      <a class="link-line" href="directorio.html">Directorio</a>
     </div>
   </section>
 
-  <section class="facts-strip">
-    <div class="wrap">
-      <div class="facts">
-        <div class="fact">
-          <span class="fact__label">Dirección</span>
-          <span class="fact__value" data-cc="direccion-corta">Calle 7 452 Por 20 y 22, Frac. Altabrisa</span>
-        </div>
-        <div class="fact">
-          <span class="fact__label">Teléfono</span>
-          <span class="fact__value"><a data-cc="telefono" href="tel:9991679719">999 167 9719</a></span>
-        </div>
-        <div class="fact">
-          <span class="fact__label">Correo</span>
-          <span class="fact__value"><a data-cc="email" href="mailto:y.yam@incarso.com">y.yam@incarso.com</a></span>
-        </div>
-      </div>
-    </div>
-  </section>
+  <a class="h-full" href="mapa.html" aria-label="Mapa de Plaza Altabrisa Mérida"><img src="images/home/slot-3.jpg" alt="Niveles y tiendas de Plaza Altabrisa Mérida" width="2048" height="792" loading="lazy"></a>
 
-  <section class="section">
-    <div class="wrap intro intro--solo">
-      <div class="reveal">
-        <h2 class="sr-only">Plaza Altabrisa Mérida</h2>
-        <p class="intro__text" data-cc="descripcion">Somos un centro comercial diseñado para que las compras, la diversión, el entretenimiento, el ejercicio y el trabajo resulten experiencia memorable. Contamos con más de 200 firmas de prestigio así como con salas de Cine VIP, food court con 25 locales, islas, restaurantes, gimnasio y un sinfín de servicios distribuidos en un espectacular edificio de más de 100 mil metros cuadrados de construcción y espacio de estacionamiento para más de 3 mil automóviles, de los cuales 1,600 se ubican en el área de sótano techado</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" style="padding-top:0">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <h2 class="h-section">Explora</h2>
-      </div>
-      <div class="access">
-        <a class="access__item reveal" href="directorio.html">
-          <div class="access__img"><img src="images/home/slot-2.jpg" alt="Pasillo de tiendas de Plaza Altabrisa Mérida" width="1200" height="675" loading="lazy"></div>
-          <span class="access__name">Directorio</span>
-        </a>
-        <a class="access__item reveal" href="mapa.html" style="--d:.15s">
-          <div class="access__img"><img src="images/home/slot-3.jpg" alt="Vista de los dos niveles de Plaza Altabrisa Mérida" width="1200" height="675" loading="lazy"></div>
-          <span class="access__name">Mapa</span>
-        </a>
-        <a class="access__item reveal" href="eventosypromociones.html">
-          <div class="access__img"><img src="images/home/slot-4.jpg" alt="Cúpula y rotonda central de Plaza Altabrisa Mérida" width="1440" height="549" loading="lazy"></div>
-          <span class="access__name">Eventos y Promociones</span>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <section class="section section--mist" aria-labelledby="galTitle">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <h2 class="h-section" id="galTitle">Fotos</h2>
-      </div>
-      <div class="gallery">
-        <figure class="gallery__item reveal" data-lb="images/galeria/m-escultura-1200.webp">
-          <img src="images/galeria/m-escultura-1200.webp" srcset="images/galeria/m-escultura-640.webp 640w, images/galeria/m-escultura-1200.webp 1200w" sizes="(max-width: 560px) 50vw, (max-width: 980px) 50vw, 33vw" width="1200" height="675" loading="lazy" alt="Escultura y área de juegos de Plaza Altabrisa Mérida">
-        </figure>
-        <figure class="gallery__item reveal" data-lb="images/galeria/int-03-1920.webp">
-          <img src="images/galeria/int-03-1280.webp" srcset="images/galeria/int-03-640.webp 640w, images/galeria/int-03-1280.webp 1280w, images/galeria/int-03-1920.webp 1920w" sizes="(max-width: 560px) 50vw, (max-width: 980px) 50vw, 33vw" width="1280" height="853" loading="lazy" alt="Planta baja y escaparates de Plaza Altabrisa Mérida">
-        </figure>
-        <figure class="gallery__item reveal" data-lb="images/galeria/int-12-1920.webp">
-          <img src="images/galeria/int-12-1280.webp" srcset="images/galeria/int-12-640.webp 640w, images/galeria/int-12-1280.webp 1280w, images/galeria/int-12-1920.webp 1920w" sizes="(max-width: 560px) 50vw, (max-width: 980px) 50vw, 33vw" width="1280" height="853" loading="lazy" alt="Acceso a Sears en Plaza Altabrisa Mérida">
-        </figure>
-        <figure class="gallery__item reveal" data-lb="images/galeria/m-cupula-1280.webp">
-          <img src="images/galeria/m-cupula-1280.webp" srcset="images/galeria/m-cupula-640.webp 640w, images/galeria/m-cupula-1280.webp 1280w" sizes="(max-width: 560px) 50vw, (max-width: 980px) 50vw, 33vw" width="1280" height="960" loading="lazy" alt="Cúpula y rotonda central de Plaza Altabrisa Mérida">
-        </figure>
-        <figure class="gallery__item reveal" data-lb="images/galeria/int-06-1920.webp">
-          <img src="images/galeria/int-06-1280.webp" srcset="images/galeria/int-06-640.webp 640w, images/galeria/int-06-1280.webp 1280w, images/galeria/int-06-1920.webp 1920w" sizes="(max-width: 560px) 50vw, (max-width: 980px) 50vw, 33vw" width="1280" height="853" loading="lazy" alt="Pasillos y dos niveles de tiendas en Plaza Altabrisa Mérida">
-        </figure>
-        <figure class="gallery__item reveal" data-lb="images/galeria/int-10-1920.webp">
-          <img src="images/galeria/int-10-1280.webp" srcset="images/galeria/int-10-640.webp 640w, images/galeria/int-10-1280.webp 1280w, images/galeria/int-10-1920.webp 1920w" sizes="(max-width: 560px) 50vw, (max-width: 980px) 50vw, 33vw" width="1280" height="853" loading="lazy" alt="Escaleras centrales y tiendas de Plaza Altabrisa Mérida">
-        </figure>
-      </div>
-      <h3 class="galeria-sub reveal">Tiendas y restaurantes</h3>
-      <div class="tiendas-fotos">
-        <figure class="gallery__item tienda-foto reveal" data-lb="images/galeria/t-sears-1280.webp">
-          <img src="images/galeria/t-sears-640.webp" srcset="images/galeria/t-sears-640.webp 640w, images/galeria/t-sears-1280.webp 1280w" sizes="(max-width: 560px) 50vw, 33vw" width="1280" height="720" loading="lazy" alt="Sears en Plaza Altabrisa Mérida">
-          <figcaption class="tienda-foto__cap">Sears</figcaption>
-        </figure>
-        <figure class="gallery__item tienda-foto reveal" data-lb="images/galeria/t-sanborns-1280.webp">
-          <img src="images/galeria/t-sanborns-640.webp" srcset="images/galeria/t-sanborns-640.webp 640w, images/galeria/t-sanborns-1280.webp 1280w" sizes="(max-width: 560px) 50vw, 33vw" width="1280" height="720" loading="lazy" alt="Sanborns en Plaza Altabrisa Mérida">
-          <figcaption class="tienda-foto__cap">Sanborns</figcaption>
-        </figure>
-        <figure class="gallery__item tienda-foto reveal" data-lb="images/galeria/t-suburbia-1280.webp">
-          <img src="images/galeria/t-suburbia-640.webp" srcset="images/galeria/t-suburbia-640.webp 640w, images/galeria/t-suburbia-1280.webp 1280w" sizes="(max-width: 560px) 50vw, 33vw" width="1280" height="720" loading="lazy" alt="Suburbia en Plaza Altabrisa Mérida">
-          <figcaption class="tienda-foto__cap">Suburbia</figcaption>
-        </figure>
-        <figure class="gallery__item tienda-foto reveal" data-lb="images/galeria/t-chili-s-1280.webp">
-          <img src="images/galeria/t-chili-s-640.webp" srcset="images/galeria/t-chili-s-640.webp 640w, images/galeria/t-chili-s-1280.webp 1280w" sizes="(max-width: 560px) 50vw, 33vw" width="1280" height="720" loading="lazy" alt="Chili's en Plaza Altabrisa Mérida">
-          <figcaption class="tienda-foto__cap">Chili's</figcaption>
-        </figure>
-        <figure class="gallery__item tienda-foto reveal" data-lb="images/galeria/t-el-ta-kanon-1280.webp">
-          <img src="images/galeria/t-el-ta-kanon-640.webp" srcset="images/galeria/t-el-ta-kanon-640.webp 640w, images/galeria/t-el-ta-kanon-1280.webp 1280w" sizes="(max-width: 560px) 50vw, 33vw" width="1280" height="720" loading="lazy" alt="El Ta´kañon en Plaza Altabrisa Mérida">
-          <figcaption class="tienda-foto__cap">El Ta´kañon</figcaption>
-        </figure>
-        <figure class="gallery__item tienda-foto reveal" data-lb="images/galeria/t-pf-chang-s-1280.webp">
-          <img src="images/galeria/t-pf-chang-s-640.webp" srcset="images/galeria/t-pf-chang-s-640.webp 640w, images/galeria/t-pf-chang-s-1280.webp 1280w" sizes="(max-width: 560px) 50vw, 33vw" width="1280" height="720" loading="lazy" alt="P.F. Chang's en Plaza Altabrisa Mérida">
-          <figcaption class="tienda-foto__cap">P.F. Chang's</figcaption>
-        </figure>
-        <figure class="gallery__item tienda-foto reveal" data-lb="images/galeria/t-sushi-roll-1280.webp">
-          <img src="images/galeria/t-sushi-roll-640.webp" srcset="images/galeria/t-sushi-roll-640.webp 640w, images/galeria/t-sushi-roll-1280.webp 1280w" sizes="(max-width: 560px) 50vw, 33vw" width="1280" height="720" loading="lazy" alt="Sushi Roll en Plaza Altabrisa Mérida">
-          <figcaption class="tienda-foto__cap">Sushi Roll</figcaption>
-        </figure>
-        <figure class="gallery__item tienda-foto reveal" data-lb="images/galeria/t-tia-milpa-1280.webp">
-          <img src="images/galeria/t-tia-milpa-640.webp" srcset="images/galeria/t-tia-milpa-640.webp 640w, images/galeria/t-tia-milpa-1280.webp 1280w" sizes="(max-width: 560px) 50vw, 33vw" width="1280" height="720" loading="lazy" alt="Tía Milpa en Plaza Altabrisa Mérida">
-          <figcaption class="tienda-foto__cap">Tía Milpa</figcaption>
-        </figure>
-        <figure class="gallery__item tienda-foto reveal" data-lb="images/galeria/t-the-italian-coffee-1280.webp">
-          <img src="images/galeria/t-the-italian-coffee-640.webp" srcset="images/galeria/t-the-italian-coffee-640.webp 640w, images/galeria/t-the-italian-coffee-1280.webp 1280w" sizes="(max-width: 560px) 50vw, 33vw" width="1280" height="720" loading="lazy" alt="The Italian Coffee en Plaza Altabrisa Mérida">
-          <figcaption class="tienda-foto__cap">The Italian Coffee</figcaption>
-        </figure>
-        <figure class="gallery__item tienda-foto reveal" data-lb="images/galeria/t-starbucks-coffee-1280.webp">
-          <img src="images/galeria/t-starbucks-coffee-640.webp" srcset="images/galeria/t-starbucks-coffee-640.webp 640w, images/galeria/t-starbucks-coffee-1280.webp 1280w" sizes="(max-width: 560px) 50vw, 33vw" width="1280" height="720" loading="lazy" alt="Starbucks en Plaza Altabrisa Mérida">
-          <figcaption class="tienda-foto__cap">Starbucks</figcaption>
-        </figure>
-        <figure class="gallery__item tienda-foto reveal" data-lb="images/galeria/t-santa-clara-1280.webp">
-          <img src="images/galeria/t-santa-clara-640.webp" srcset="images/galeria/t-santa-clara-640.webp 640w, images/galeria/t-santa-clara-1280.webp 1280w" sizes="(max-width: 560px) 50vw, 33vw" width="1280" height="720" loading="lazy" alt="Santa Clara en Plaza Altabrisa Mérida">
-          <figcaption class="tienda-foto__cap">Santa Clara</figcaption>
-        </figure>
-        <figure class="gallery__item tienda-foto reveal" data-lb="images/galeria/t-good-tea-1280.webp">
-          <img src="images/galeria/t-good-tea-640.webp" srcset="images/galeria/t-good-tea-640.webp 640w, images/galeria/t-good-tea-1280.webp 1280w" sizes="(max-width: 560px) 50vw, 33vw" width="1280" height="720" loading="lazy" alt="Good Tea en Plaza Altabrisa Mérida">
-          <figcaption class="tienda-foto__cap">Good Tea</figcaption>
-        </figure>
-      </div>
+  <section class="h-full h-full--txt">
+    <img src="images/home/slot-4.jpg" alt="Pasillos de Plaza Altabrisa Mérida" width="2048" height="819" loading="lazy">
+    <div class="h-full__txt reveal">
+      <h2 class="h-full__title">Más de 200 firmas, cine, restaurantes y servicios</h2>
+      <a class="link-line" href="eventosypromociones.html">Eventos y Promociones</a>
     </div>
   </section>
 </main>
@@ -188,7 +69,14 @@
 <footer class="site-footer">
   <div class="wrap">
     <div class="footer-top">
-      <a class="footer-logo" href="index.html" aria-label="Plaza Altabrisa Mérida, inicio"><img src="images/logo-blanco.png" alt="Plaza Altabrisa Mérida" width="250" height="107" loading="lazy"></a>
+      <div class="footer-brand">
+        <a class="footer-logo" href="index.html" aria-label="Plaza Altabrisa Mérida, inicio"><img src="images/logo-blanco.png" alt="Plaza Altabrisa Mérida" width="250" height="107" loading="lazy"></a>
+        <div class="footer-contact">
+          <p data-cc="direccion">Calle 7 452 Por 20 y 22, Frac. Altabrisa, C.P. 97130 Mérida, Yuc., México.</p>
+          <p>Tel. <a data-cc="telefono" href="tel:9991679719">999 167 9719</a></p>
+          <p><a href="mailto:informacion.comercial@incarso.com">informacion.comercial@incarso.com</a></p>
+        </div>
+      </div>
       <nav class="footer-nav" aria-label="Pie">
         <span class="footer-title">Navegación</span>
         <a href="index.html">Inicio</a>
@@ -197,22 +85,14 @@
         <a href="eventosypromociones.html">Eventos y Promociones</a>
         <a href="contacto.html">Contacto</a>
       </nav>
-      <div class="footer-contact">
-        <span class="footer-title" data-cc="nombre">Plaza Altabrisa Mérida</span>
-        <p data-cc="direccion">Calle 7 452 Por 20 y 22, Frac. Altabrisa, C.P. 97130 Mérida, Yuc., México.</p>
-        <p>Tel. <a data-cc="telefono" href="tel:9991679719">999 167 9719</a></p>
-        <p><a data-cc="email" href="mailto:y.yam@incarso.com">y.yam@incarso.com</a></p>
-      </div>
-      <div class="footer-social">
-        <span class="footer-title">Síguenos</span>
-        <div class="social">
+    </div>
+    <div class="footer-bottom">
+      <div class="social">
           <a href="https://www.facebook.com/altabrisameridamx" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H8v3h2.5V21h3z"/></svg></a>
           <a href="https://www.instagram.com/plazaaltabrisa" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 7.3A4.7 4.7 0 1 0 12 16.7 4.7 4.7 0 0 0 12 7.3zm0 7.7a3 3 0 1 1 0-6 3 3 0 0 1 0 6zm6-7.9a1.1 1.1 0 1 1-2.2 0 1.1 1.1 0 0 1 2.2 0zM21.9 8c-.1-1.6-.4-3-1.6-4.2S17.6 2.2 16 2.1C14.4 2 9.6 2 8 2.1 6.4 2.2 5 2.5 3.8 3.7S2.2 6.4 2.1 8C2 9.6 2 14.4 2.1 16c.1 1.6.4 3 1.6 4.2s2.6 1.5 4.2 1.6c1.6.1 6.4.1 8 0 1.6-.1 3-.4 4.2-1.6s1.5-2.6 1.6-4.2c.1-1.6.1-6.4 0-8zm-2.1 9.8a3.2 3.2 0 0 1-1.8 1.8c-1.3.5-4.3.4-5.6.4s-4.4.1-5.6-.4a3.2 3.2 0 0 1-1.8-1.8c-.5-1.3-.4-4.3-.4-5.6s-.1-4.4.4-5.6A3.2 3.2 0 0 1 6.8 4.6C8 4.1 11 4.2 12.4 4.2s4.4-.1 5.6.4a3.2 3.2 0 0 1 1.8 1.8c.5 1.3.4 4.3.4 5.6s.1 4.4-.4 5.6z"/></svg></a>
           <a href="https://twitter.com/plazaaltabrisa" target="_blank" rel="noopener" aria-label="X"><svg viewBox="0 0 24 24"><path d="M17.8 3h3.1l-6.8 7.7L22 21h-6.2l-4.9-6.4L5.3 21H2.2l7.2-8.3L1.8 3h6.4l4.4 5.8L17.8 3zm-1.1 16.2h1.7L7.4 4.7H5.6l11.1 14.5z"/></svg></a>
         </div>
-      </div>
     </div>
-    <div class="footer-bottom" aria-hidden="true"></div>
   </div>
 </footer>
 
@@ -258,6 +138,6 @@
 })();
 </script>
 
-<script src="Scripts/site.js?v=20261125b" defer></script>
+<script src="Scripts/site.js?v=20261216" defer></script>
 </body>
 </html>
